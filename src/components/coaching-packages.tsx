@@ -19,7 +19,7 @@ interface Package {
 const packages: Package[] = [
   {
     name: 'Clarity Session',
-    price: 297,
+    price: 127,
     features: [
       { text: '80-minute deep dive' },
       { text: 'Personalized meditation practice' },
@@ -30,7 +30,7 @@ const packages: Package[] = [
   },
   {
     name: 'Soul Alignment',
-    price: 997,
+    price: 597,
     features: [
       { text: '12 weeks of transformation' },
       { text: 'Weekly 60-min sessions' },
@@ -44,7 +44,7 @@ const packages: Package[] = [
   },
   {
     name: 'Complete Awakening',
-    price: 2497,
+    price: 1497,
     features: [
       { text: '6 months of guidance' },
       { text: 'Bi-weekly sessions' },
